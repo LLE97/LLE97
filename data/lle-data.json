@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31T14:50:38.031259+00:00",
+  "updated": "2026-12-31T21:14:58.917043+00:00",
   "followers": "1.95M+",
-  "kick_online": false,
-  "kick_status": "غير متصل حالياً",
+  "kick_online": true,
+  "kick_status": "متصل الآن",
   "latest_video": {
     "title": "سلسلتنا #7 | المديونير 🏰",
     "url": "https://www.youtube.com/watch?v=haYxe2UetRw",
     "thumbnail": "https://i.ytimg.com/vi/haYxe2UetRw/maxresdefault.jpg"
   },
   "latest_stream": {
-    "title": "",
+    "title": "بث رايق يسبب حرايق",
     "url": "https://kick.com/lle"
   }
 }
