@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01T23:24:32.312152+00:00",
+  "updated": "2027-01-02T03:37:41.760241+00:00",
   "followers": "1.95M+",
-  "kick_online": true,
-  "kick_status": "متصل الآن",
+  "kick_online": false,
+  "kick_status": "غير متصل حالياً",
   "latest_video": {
-    "title": "سلسلتنا #7 | المديونير 🏰",
-    "url": "https://www.youtube.com/watch?v=haYxe2UetRw",
-    "thumbnail": "https://i.ytimg.com/vi/haYxe2UetRw/maxresdefault.jpg"
+    "title": "",
+    "url": "",
+    "thumbnail": ""
   },
   "latest_stream": {
-    "title": "بث ليلي",
+    "title": "",
     "url": "https://kick.com/lle"
   }
 }
